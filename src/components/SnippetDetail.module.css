@@ -1,0 +1,30 @@
+.root { display: flex; flex-direction: column; height: 100%; overflow: hidden; }
+.header { display: flex; align-items: center; justify-content: space-between; padding: 14px 20px; border-bottom: 1px solid var(--border); background: var(--surface); flex-shrink: 0; gap: 12px; }
+.headerLeft { display: flex; align-items: center; gap: 8px; }
+.langPill { font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; padding: 3px 8px; border-radius: 4px; border: 1px solid; }
+.pinnedBadge { font-size: 10px; color: var(--accent); padding: 2px 7px; border: 1px solid rgba(212,80,10,0.3); border-radius: 4px; background: rgba(212,80,10,0.06); }
+.headerActions { display: flex; align-items: center; gap: 6px; }
+.actionBtn { width: 30px; height: 30px; display: flex; align-items: center; justify-content: center; background: transparent; border: 1px solid var(--border); border-radius: 5px; cursor: pointer; font-size: 14px; color: var(--text-muted); transition: all 0.12s; }
+.actionBtn:hover { border-color: var(--accent); color: var(--accent); }
+.actionBtn.active { border-color: var(--accent); color: var(--accent); background: rgba(212,80,10,0.06); }
+.actionBtn.danger:hover { border-color: #e05252; color: #e05252; }
+.copyBtn { padding: 6px 14px; background: var(--accent); border: none; color: white; border-radius: 5px; cursor: pointer; font-family: var(--mono); font-size: 12px; font-weight: 600; transition: all 0.15s; min-width: 100px; text-align: center; }
+.copyBtn:hover { opacity: 0.88; }
+.copyBtn.copied { background: var(--accent-2); }
+.meta { padding: 16px 20px; border-bottom: 1px solid var(--border); display: flex; flex-direction: column; gap: 7px; flex-shrink: 0; }
+.title { font-family: var(--sans); font-size: 20px; font-weight: 800; color: var(--text); letter-spacing: -0.02em; }
+.metaRow { display: flex; align-items: center; gap: 6px; font-size: 11px; color: var(--text-dim); flex-wrap: wrap; }
+.tags { display: flex; gap: 5px; flex-wrap: wrap; }
+.tag { font-size: 11px; color: var(--accent-2); background: rgba(26,107,74,0.07); padding: 2px 7px; border-radius: 4px; border: 1px solid rgba(26,107,74,0.18); }
+.note { font-size: 12px; color: var(--text-muted); background: var(--surface); padding: 8px 10px; border-radius: 5px; border-left: 3px solid var(--border-hi); line-height: 1.5; }
+.codeWrap { flex: 1; display: flex; flex-direction: column; overflow: hidden; }
+.codeHeader { display: flex; align-items: center; justify-content: space-between; padding: 10px 20px; border-bottom: 1px solid var(--border); background: var(--surface); flex-shrink: 0; }
+.codeLabel { font-size: 10px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-dim); }
+.codeHint { font-size: 10px; color: var(--text-dim); font-style: italic; }
+.codeBody { flex: 1; overflow-y: auto; display: flex; background: #faf8f4; }
+.lineNums { display: flex; flex-direction: column; padding: 16px 0; background: var(--surface); border-right: 1px solid var(--border); user-select: none; flex-shrink: 0; }
+.lineNum { display: block; font-family: var(--mono); font-size: 12px; color: var(--text-dim); padding: 0 12px; line-height: 1.7; text-align: right; min-width: 40px; }
+.code { flex: 1; font-family: var(--mono); font-size: 12.5px; line-height: 1.7; padding: 16px 20px; white-space: pre; overflow-x: auto; color: var(--text); cursor: default; }
+.codeLine { border-radius: 3px; padding: 0 4px; margin: 0 -4px; transition: background 0.1s; cursor: pointer; }
+.codeLine:hover { background: rgba(212,80,10,0.07); }
+.codeLine.copiedLine { background: rgba(26,107,74,0.12); }

@@ -1,0 +1,8 @@
+.root { display: flex; flex-direction: column; height: 100vh; width: 100vw; overflow: hidden; }
+.body { display: flex; flex: 1; overflow: hidden; }
+.detail { flex: 1; overflow: hidden; position: relative; background: var(--card); border-left: 1px solid var(--border); }
+.emptyDetail { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; gap: 12px; color: var(--text-dim); }
+.emptyIcon { font-size: 32px; }
+.emptyText { font-size: 13px; }
+.emptyBtn { margin-top: 4px; padding: 8px 20px; background: var(--accent); border: none; color: white; border-radius: 6px; cursor: pointer; font-family: var(--mono); font-size: 12px; font-weight: 500; transition: opacity 0.15s; }
+.emptyBtn:hover { opacity: 0.85; }

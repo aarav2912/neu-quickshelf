@@ -1,0 +1,22 @@
+{
+  "name": "quickshelf",
+  "version": "1.0.0",
+  "description": "Developer snippet manager using Neutralino storage, clipboard, filesystem",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "neu:dev": "concurrently \"vite\" \"neu run --frontend-lib-dev\"",
+    "neu:build": "vite build && neu build"
+  },
+  "dependencies": {
+    "@neutralinojs/lib": "^3.11.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "framer-motion": "^11.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.0",
+    "concurrently": "^8.2.0",
+    "vite": "^5.0.0"
+  }
+}

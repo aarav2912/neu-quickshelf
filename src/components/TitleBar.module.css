@@ -1,0 +1,10 @@
+.bar { display: flex; align-items: center; height: 44px; padding: 0 16px; background: var(--surface); border-bottom: 1px solid var(--border); -webkit-app-region: drag; flex-shrink: 0; gap: 16px; }
+.left { display: flex; gap: 8px; -webkit-app-region: no-drag; }
+.dot { width: 12px; height: 12px; border-radius: 50%; cursor: pointer; opacity: 0.8; transition: opacity 0.15s, transform 0.1s; }
+.dot:hover { opacity: 1; transform: scale(1.15); }
+.logo { font-family: var(--sans); font-size: 15px; font-weight: 800; color: var(--text); }
+.actions { margin-left: auto; display: flex; align-items: center; gap: 8px; -webkit-app-region: no-drag; }
+.actionBtn { padding: 5px 12px; background: transparent; border: 1px solid var(--border-hi); color: var(--text-muted); border-radius: 5px; cursor: pointer; font-family: var(--mono); font-size: 11px; transition: all 0.15s; }
+.actionBtn:hover { border-color: var(--accent); color: var(--accent); }
+.newBtn { padding: 5px 14px; background: var(--accent); border: none; color: white; border-radius: 5px; cursor: pointer; font-family: var(--mono); font-size: 12px; font-weight: 600; transition: opacity 0.15s; }
+.newBtn:hover { opacity: 0.85; }
