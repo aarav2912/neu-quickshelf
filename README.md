@@ -78,7 +78,7 @@ quickshelf/
 ## Getting Started
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/quickshelf
+git clone https://github.com/aarav2912/quickshelf
 cd quickshelf
 neu update --latest
 neu run
