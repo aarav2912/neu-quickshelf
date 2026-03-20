@@ -57,6 +57,9 @@ Custom titlebar with minimize, maximize, close and `windowClose` event handling.
 
 ---
 
+<img width="1917" height="1008" alt="image" src="https://github.com/user-attachments/assets/c66c7d54-66a2-4b62-af02-ae664cb699a2" />
+
+
 ## Project Structure
 
 ```
